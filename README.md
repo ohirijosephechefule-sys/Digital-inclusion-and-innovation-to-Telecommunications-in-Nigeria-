@@ -1,0 +1,2 @@
+# Digital-inclusion-and-innovation-to-Telecommunications-in-Nigeria-
+Our project leverages telecommunications as a powerful digital tool to bridge communication gaps and improve access to information in today’s fast-paced digital era. The solution focuses on delivering a reliable, affordable, and user-friendly communication platform that supports real-time interaction, especially in underserved and remote communcat.
